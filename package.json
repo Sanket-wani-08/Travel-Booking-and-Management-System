@@ -1,0 +1,15 @@
+{
+  "name": "travel-booking-and-management-system",
+  "version": "1.0.0",
+  "description": "Full-Stack MERN Travel Booking & Management System",
+  "scripts": {
+    "dev:backend": "cd Backend && npm run dev",
+    "dev:frontend": "cd Frontend && npm run dev",
+    "seed": "cd Backend && npm run seed",
+    "test:backend": "cd Backend && node test-runner.js",
+    "build": "cd Frontend && npm run build"
+  },
+  "keywords": ["mern", "travel-booking", "react", "node", "mongodb", "express"],
+  "author": "",
+  "license": "ISC"
+}
