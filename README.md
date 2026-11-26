@@ -242,16 +242,7 @@ Demo buttons on the login page allow 1-click credential autofill:
 
 ---
 
-## 📸 Screenshots Directory
 
-Major page screenshots and verification captures are organized in the [`screenshots/`](./screenshots) folder:
-- **`01_home_page.png`**: Homepage hero, search bar, services & featured tours.
-- **`02_tours_listing_page.png`**: Multi-parameter search, category pills & tour cards.
-- **`03_package_details_page.png`**: Gallery, itinerary, and booking reservation modal.
-- **`04_login_and_register.png`**: Figma 2-column authentication with demo fill buttons.
-- **`05_user_dashboard.png`**: Traveller bookings, status badges & printable voucher.
-- **`06_admin_dashboard_kpis.png`**: Real-time KPI stats & package inventory CRUD.
-- **`07_admin_bookings_verification.png`**: Customer calling workflow with click-to-call link & "Accept Booking" buttons.
 
 ---
 
