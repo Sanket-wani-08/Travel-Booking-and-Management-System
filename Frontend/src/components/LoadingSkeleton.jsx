@@ -43,3 +43,5 @@ export const TableSkeleton = ({ rows = 5 }) => {
     </div>
   );
 };
+
+

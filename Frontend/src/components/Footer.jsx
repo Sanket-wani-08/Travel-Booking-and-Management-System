@@ -11,8 +11,8 @@ export const Footer = () => {
           <div className="lg:col-span-2 space-y-4">
             <Link to="/" className="flex items-center gap-1">
               <span className="text-2xl font-black text-slate-900 tracking-tight flex items-center">
-                KRISHNA<span className="text-[#FAA935]">HOLIDAYS</span>
-                <Plane className="w-5 h-5 text-[#FAA935] ml-0.5 -mt-3 rotate-45" />
+                KRISHNA<span className="text-[#E89520]">HOLIDAYS</span>
+                <Plane className="w-5 h-5 text-[#E89520] ml-0.5 -mt-3 rotate-45" />
               </span>
             </Link>
             <p className="text-xs text-slate-500 max-w-sm leading-relaxed">
@@ -23,28 +23,28 @@ export const Footer = () => {
             <div className="flex items-center space-x-3 pt-2">
               <a
                 href="#youtube"
-                className="w-8 h-8 rounded-full bg-[#FAA935] hover:bg-[#E89520] text-white flex items-center justify-center font-bold text-xs transition"
+                className="w-8 h-8 rounded-full bg-[#E89520] hover:bg-[#E89520] text-white flex items-center justify-center font-bold text-xs transition"
                 aria-label="YouTube"
               >
                 ▶
               </a>
               <a
                 href="#twitter"
-                className="w-8 h-8 rounded-full bg-[#FAA935] hover:bg-[#E89520] text-white flex items-center justify-center font-bold text-xs transition"
+                className="w-8 h-8 rounded-full bg-[#E89520] hover:bg-[#E89520] text-white flex items-center justify-center font-bold text-xs transition"
                 aria-label="Twitter"
               >
                 𝕏
               </a>
               <a
                 href="#facebook"
-                className="w-8 h-8 rounded-full bg-[#FAA935] hover:bg-[#E89520] text-white flex items-center justify-center font-bold text-xs transition"
+                className="w-8 h-8 rounded-full bg-[#E89520] hover:bg-[#E89520] text-white flex items-center justify-center font-bold text-xs transition"
                 aria-label="Facebook"
               >
                 f
               </a>
               <a
                 href="#instagram"
-                className="w-8 h-8 rounded-full bg-[#FAA935] hover:bg-[#E89520] text-white flex items-center justify-center font-bold text-xs transition"
+                className="w-8 h-8 rounded-full bg-[#E89520] hover:bg-[#E89520] text-white flex items-center justify-center font-bold text-xs transition"
                 aria-label="Instagram"
               >
                 📷
@@ -59,17 +59,17 @@ export const Footer = () => {
             </h4>
             <ul className="space-y-2.5 text-xs">
               <li>
-                <Link to="/" className="hover:text-[#FAA935] transition">
+                <Link to="/" className="hover:text-[#E89520] transition">
                   Home
                 </Link>
               </li>
               <li>
-                <Link to="/about" className="hover:text-[#FAA935] transition">
+                <Link to="/about" className="hover:text-[#E89520] transition">
                   About
                 </Link>
               </li>
               <li>
-                <Link to="/packages" className="hover:text-[#FAA935] transition">
+                <Link to="/packages" className="hover:text-[#E89520] transition">
                   Tours
                 </Link>
               </li>
@@ -83,17 +83,17 @@ export const Footer = () => {
             </h4>
             <ul className="space-y-2.5 text-xs">
               <li>
-                <a href="#gallery" className="hover:text-[#FAA935] transition">
+                <a href="#gallery" className="hover:text-[#E89520] transition">
                   Gallery
                 </a>
               </li>
               <li>
-                <Link to="/login" className="hover:text-[#FAA935] transition">
+                <Link to="/login" className="hover:text-[#E89520] transition">
                   Login
                 </Link>
               </li>
               <li>
-                <Link to="/register" className="hover:text-[#FAA935] transition">
+                <Link to="/register" className="hover:text-[#E89520] transition">
                   Register
                 </Link>
               </li>
@@ -107,15 +107,15 @@ export const Footer = () => {
             </h4>
             <ul className="space-y-3 text-xs text-slate-600">
               <li className="flex items-center gap-2">
-                <MapPin className="w-3.5 h-3.5 text-[#FAA935] shrink-0" />
+                <MapPin className="w-3.5 h-3.5 text-[#E89520] shrink-0" />
                 <span>Address : Kalol, Gujarat, India</span>
               </li>
               <li className="flex items-center gap-2">
-                <Mail className="w-3.5 h-3.5 text-[#FAA935] shrink-0" />
+                <Mail className="w-3.5 h-3.5 text-[#E89520] shrink-0" />
                 <span>Email : info@krishnaholidays.com</span>
               </li>
               <li className="flex items-center gap-2">
-                <Phone className="w-3.5 h-3.5 text-[#FAA935] shrink-0" />
+                <Phone className="w-3.5 h-3.5 text-[#E89520] shrink-0" />
                 <span>Phone : +91 98250 12345</span>
               </li>
             </ul>
@@ -130,3 +130,5 @@ export const Footer = () => {
     </footer>
   );
 };
+
+

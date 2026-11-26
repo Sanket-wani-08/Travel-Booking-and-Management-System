@@ -86,8 +86,8 @@ export const RegisterPage = () => {
           <div>
             {/* Header with Plane */}
             <div className="relative text-center mb-6">
-              <div className="flex items-center justify-center gap-1.5 text-[#FAA935] mb-1">
-                <span className="text-2xl font-extrabold tracking-tight font-serif text-[#FAA935] uppercase">
+              <div className="flex items-center justify-center gap-1.5 text-[#E89520] mb-1">
+                <span className="text-2xl font-extrabold tracking-tight font-serif text-[#E89520] uppercase">
                   Create An Account
                 </span>
                 <Plane className="w-5 h-5 rotate-45 ml-1 animate-bounce" />
@@ -114,7 +114,7 @@ export const RegisterPage = () => {
                     placeholder="First Name"
                     className={`w-full px-3.5 py-2.5 bg-white border ${
                       errors.firstName ? "border-rose-400" : "border-slate-200"
-                    } rounded-xl text-xs text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#FAA935] placeholder-slate-400 font-medium shadow-2xs`}
+                    } rounded-xl text-xs text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#E89520] placeholder-slate-400 font-medium shadow-2xs`}
                   />
                   {errors.firstName && (
                     <p className="text-[10px] text-rose-600 mt-0.5">{errors.firstName.message}</p>
@@ -128,7 +128,7 @@ export const RegisterPage = () => {
                     placeholder="Last Name"
                     className={`w-full px-3.5 py-2.5 bg-white border ${
                       errors.lastName ? "border-rose-400" : "border-slate-200"
-                    } rounded-xl text-xs text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#FAA935] placeholder-slate-400 font-medium shadow-2xs`}
+                    } rounded-xl text-xs text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#E89520] placeholder-slate-400 font-medium shadow-2xs`}
                   />
                   {errors.lastName && (
                     <p className="text-[10px] text-rose-600 mt-0.5">{errors.lastName.message}</p>
@@ -143,7 +143,7 @@ export const RegisterPage = () => {
                   placeholder="Enter Email"
                   className={`w-full px-3.5 py-2.5 bg-white border ${
                     errors.email ? "border-rose-400" : "border-slate-200"
-                  } rounded-xl text-xs text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#FAA935] placeholder-slate-400 font-medium shadow-2xs`}
+                  } rounded-xl text-xs text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#E89520] placeholder-slate-400 font-medium shadow-2xs`}
                 />
                 {errors.email && (
                   <p className="text-[10px] text-rose-600 mt-0.5">{errors.email.message}</p>
@@ -157,7 +157,7 @@ export const RegisterPage = () => {
                   placeholder="Enter Password (min 6 chars)"
                   className={`w-full px-3.5 py-2.5 bg-white border ${
                     errors.password ? "border-rose-400" : "border-slate-200"
-                  } rounded-xl text-xs text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#FAA935] placeholder-slate-400 font-medium shadow-2xs`}
+                  } rounded-xl text-xs text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#E89520] placeholder-slate-400 font-medium shadow-2xs`}
                 />
                 {errors.password && (
                   <p className="text-[10px] text-rose-600 mt-0.5">{errors.password.message}</p>
@@ -171,7 +171,7 @@ export const RegisterPage = () => {
                   placeholder="Mobile Number"
                   className={`w-full px-3.5 py-2.5 bg-white border ${
                     errors.mobileNumber ? "border-rose-400" : "border-slate-200"
-                  } rounded-xl text-xs text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#FAA935] placeholder-slate-400 font-medium shadow-2xs`}
+                  } rounded-xl text-xs text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#E89520] placeholder-slate-400 font-medium shadow-2xs`}
                 />
                 {errors.mobileNumber && (
                   <p className="text-[10px] text-rose-600 mt-0.5">{errors.mobileNumber.message}</p>
@@ -187,7 +187,7 @@ export const RegisterPage = () => {
                     onClick={() => setRole("user")}
                     className={`px-3 py-1 rounded-lg text-xs font-bold transition ${
                       role === "user"
-                        ? "bg-[#FAA935] text-white"
+                        ? "bg-[#E89520] text-white"
                         : "bg-slate-100 text-slate-600"
                     }`}
                   >
@@ -198,7 +198,7 @@ export const RegisterPage = () => {
                     onClick={() => setRole("admin")}
                     className={`px-3 py-1 rounded-lg text-xs font-bold transition ${
                       role === "admin"
-                        ? "bg-[#FAA935] text-white"
+                        ? "bg-[#E89520] text-white"
                         : "bg-slate-100 text-slate-600"
                     }`}
                   >
@@ -210,7 +210,7 @@ export const RegisterPage = () => {
               <button
                 type="submit"
                 disabled={isSubmitting}
-                className="w-full py-3.5 bg-[#FAA935] hover:bg-[#E89520] disabled:bg-slate-300 text-white font-bold text-xs uppercase tracking-wider rounded-xl shadow-md shadow-amber-500/30 transition duration-200 flex items-center justify-center gap-2 mt-2"
+                className="w-full py-3.5 bg-[#E89520] hover:bg-[#E89520] disabled:bg-slate-300 text-white font-bold text-xs uppercase tracking-wider rounded-xl shadow-md shadow-amber-500/30 transition duration-200 flex items-center justify-center gap-2 mt-2"
               >
                 {isSubmitting ? (
                   <div className="w-4 h-4 border-2 border-white/30 border-t-white rounded-full animate-spin"></div>
@@ -253,14 +253,14 @@ export const RegisterPage = () => {
 
             <p className="text-center text-xs text-slate-500 mt-4">
               Already have an account?{" "}
-              <Link to="/login" className="font-bold text-[#FAA935] hover:text-[#E89520]">
+              <Link to="/login" className="font-bold text-[#E89520] hover:text-[#E89520]">
                 Login
               </Link>
             </p>
           </div>
 
           {/* Landmarks Silhouette Illustration */}
-          <div className="mt-8 flex justify-between items-end opacity-25 px-4 pointer-events-none select-none text-[#FAA935]">
+          <div className="mt-8 flex justify-between items-end opacity-25 px-4 pointer-events-none select-none text-[#E89520]">
             <svg className="w-16 h-12" viewBox="0 0 100 80" fill="currentColor">
               <path d="M50 0 C45 20 40 30 35 40 L35 80 L65 80 L65 40 C60 30 55 20 50 0 Z" />
               <rect x="25" y="40" width="10" height="40" />
@@ -275,3 +275,5 @@ export const RegisterPage = () => {
     </div>
   );
 };
+
+

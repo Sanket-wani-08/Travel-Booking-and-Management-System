@@ -16,8 +16,8 @@ export const Navbar = () => {
   };
 
   const navLinkClass = ({ isActive }) =>
-    `text-sm font-medium transition-colors hover:text-[#FAA935] ${
-      isActive ? "text-[#FAA935] font-semibold" : "text-slate-600"
+    `text-sm font-medium transition-colors hover:text-[#E89520] ${
+      isActive ? "text-[#E89520] font-semibold" : "text-slate-600"
     }`;
 
   return (
@@ -27,8 +27,8 @@ export const Navbar = () => {
           {/* Brand Logo - Krishna Holidays with plane */}
           <Link to="/" className="flex items-center gap-1 group">
             <span className="text-2xl font-black text-slate-900 tracking-tight flex items-center">
-              KRISHNA<span className="text-[#FAA935]">HOLIDAYS</span>
-              <Plane className="w-5 h-5 text-[#FAA935] ml-0.5 -mt-3 rotate-45 group-hover:translate-x-1 group-hover:-translate-y-1 transition duration-300" />
+              KRISHNA<span className="text-[#E89520]">HOLIDAYS</span>
+              <Plane className="w-5 h-5 text-[#E89520] ml-0.5 -mt-3 rotate-45 group-hover:translate-x-1 group-hover:-translate-y-1 transition duration-300" />
             </span>
           </Link>
 
@@ -59,7 +59,7 @@ export const Navbar = () => {
                   } transition`
                 }
               >
-                <ShieldCheck className="w-4 h-4 text-[#FAA935]" />
+                <ShieldCheck className="w-4 h-4 text-[#E89520]" />
                 Admin Panel
               </NavLink>
             )}
@@ -76,13 +76,13 @@ export const Navbar = () => {
                   <img
                     src={user.avatar || "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=150&q=80"}
                     alt={user.name}
-                    className="w-9 h-9 rounded-full object-cover ring-2 ring-[#FAA935]/40"
+                    className="w-9 h-9 rounded-full object-cover ring-2 ring-[#E89520]/40"
                   />
                   <div className="text-left pr-1">
                     <p className="text-xs font-semibold text-slate-800 leading-tight">
                       {user.name.split(" ")[0]}
                     </p>
-                    <span className="text-[10px] uppercase font-bold text-[#FAA935] tracking-wider">
+                    <span className="text-[10px] uppercase font-bold text-[#E89520] tracking-wider">
                       {user.role}
                     </span>
                   </div>
@@ -100,9 +100,9 @@ export const Navbar = () => {
                       <Link
                         to="/dashboard"
                         onClick={() => setDropdownOpen(false)}
-                        className="flex items-center gap-2.5 px-4 py-2.5 text-sm text-slate-700 hover:bg-amber-50 hover:text-[#FAA935] transition"
+                        className="flex items-center gap-2.5 px-4 py-2.5 text-sm text-slate-700 hover:bg-amber-50 hover:text-[#E89520] transition"
                       >
-                        <CalendarCheck className="w-4 h-4 text-[#FAA935]" />
+                        <CalendarCheck className="w-4 h-4 text-[#E89520]" />
                         My Bookings & Profile
                       </Link>
                     )}
@@ -113,7 +113,7 @@ export const Navbar = () => {
                         onClick={() => setDropdownOpen(false)}
                         className="flex items-center gap-2.5 px-4 py-2.5 text-sm text-amber-700 font-medium hover:bg-amber-50 transition"
                       >
-                        <ShieldCheck className="w-4 h-4 text-[#FAA935]" />
+                        <ShieldCheck className="w-4 h-4 text-[#E89520]" />
                         Admin Dashboard
                       </Link>
                     )}
@@ -134,13 +134,13 @@ export const Navbar = () => {
               <div className="flex items-center space-x-2">
                 <Link
                   to="/login"
-                  className="text-xs font-bold text-slate-700 hover:text-[#FAA935] px-4 py-2 rounded-full transition"
+                  className="text-xs font-bold text-slate-700 hover:text-[#E89520] px-4 py-2 rounded-full transition"
                 >
                   Login
                 </Link>
                 <Link
                   to="/register"
-                  className="text-xs font-bold text-white bg-[#FAA935] hover:bg-[#E89520] px-5 py-2.5 rounded-full shadow-md shadow-amber-500/20 transition transform hover:scale-105"
+                  className="text-xs font-bold text-white bg-[#E89520] hover:bg-[#E89520] px-5 py-2.5 rounded-full shadow-md shadow-amber-500/20 transition transform hover:scale-105"
                 >
                   Register
                 </Link>
@@ -152,7 +152,7 @@ export const Navbar = () => {
           <div className="flex md:hidden items-center gap-2">
             <button
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-              className="p-2 rounded-xl text-slate-600 hover:text-[#FAA935] hover:bg-slate-100 transition"
+              className="p-2 rounded-xl text-slate-600 hover:text-[#E89520] hover:bg-slate-100 transition"
               aria-label="Toggle navigation menu"
             >
               {mobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
@@ -167,21 +167,21 @@ export const Navbar = () => {
           <Link
             to="/"
             onClick={() => setMobileMenuOpen(false)}
-            className="block px-3 py-2 rounded-xl text-base font-medium text-slate-700 hover:bg-amber-50 hover:text-[#FAA935]"
+            className="block px-3 py-2 rounded-xl text-base font-medium text-slate-700 hover:bg-amber-50 hover:text-[#E89520]"
           >
             Home
           </Link>
           <Link
             to="/about"
             onClick={() => setMobileMenuOpen(false)}
-            className="block px-3 py-2 rounded-xl text-base font-medium text-slate-700 hover:bg-amber-50 hover:text-[#FAA935]"
+            className="block px-3 py-2 rounded-xl text-base font-medium text-slate-700 hover:bg-amber-50 hover:text-[#E89520]"
           >
             About
           </Link>
           <Link
             to="/packages"
             onClick={() => setMobileMenuOpen(false)}
-            className="block px-3 py-2 rounded-xl text-base font-medium text-slate-700 hover:bg-amber-50 hover:text-[#FAA935]"
+            className="block px-3 py-2 rounded-xl text-base font-medium text-slate-700 hover:bg-amber-50 hover:text-[#E89520]"
           >
             Tours
           </Link>
@@ -190,7 +190,7 @@ export const Navbar = () => {
             <Link
               to="/dashboard"
               onClick={() => setMobileMenuOpen(false)}
-              className="block px-3 py-2 rounded-xl text-base font-medium text-slate-700 hover:bg-amber-50 hover:text-[#FAA935]"
+              className="block px-3 py-2 rounded-xl text-base font-medium text-slate-700 hover:bg-amber-50 hover:text-[#E89520]"
             >
               My Bookings & Profile
             </Link>
@@ -200,7 +200,7 @@ export const Navbar = () => {
             <Link
               to="/admin"
               onClick={() => setMobileMenuOpen(false)}
-              className="block px-3 py-2 rounded-xl text-base font-semibold text-[#FAA935] bg-amber-50"
+              className="block px-3 py-2 rounded-xl text-base font-semibold text-[#E89520] bg-amber-50"
             >
               Admin Dashboard
             </Link>
@@ -243,7 +243,7 @@ export const Navbar = () => {
                 <Link
                   to="/register"
                   onClick={() => setMobileMenuOpen(false)}
-                  className="flex items-center justify-center py-2.5 text-xs font-bold text-white bg-[#FAA935] rounded-full shadow-md"
+                  className="flex items-center justify-center py-2.5 text-xs font-bold text-white bg-[#E89520] rounded-full shadow-md"
                 >
                   Register
                 </Link>
@@ -255,3 +255,5 @@ export const Navbar = () => {
     </nav>
   );
 };
+
+

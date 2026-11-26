@@ -9,7 +9,7 @@ A production-ready, responsive full-stack **Travel Booking & Management System**
 - **Official Address**: **Kalol, Gujarat, India**
 - **Email Contact**: `info@krishnaholidays.com` / `contact@krishnaholidays.com`
 - **Phone Helpline**: `+91 98250 12345`
-- **Primary Brand Color**: `#FAA935` (Warm Golden Amber)
+- **Primary Brand Color**: `#E89520` (Warm Amber, updated UI)
 
 ---
 

@@ -17,3 +17,4 @@ router.get("/bookings", getAllBookings);
 router.patch("/bookings/:id/status", updateBookingStatus);
 
 export default router;
+

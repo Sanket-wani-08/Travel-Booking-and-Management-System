@@ -96,7 +96,7 @@ export const BookingModal = ({ pkg, isOpen, onClose, onBookingSuccess }) => {
     return (
       <div className="fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-4">
         <div className="bg-white rounded-3xl p-6 max-w-md w-full text-center space-y-4 shadow-xl">
-          <div className="w-12 h-12 rounded-full bg-amber-100 text-[#FAA935] flex items-center justify-center mx-auto">
+          <div className="w-12 h-12 rounded-full bg-amber-100 text-[#E89520] flex items-center justify-center mx-auto">
             <ShieldCheck className="w-6 h-6" />
           </div>
           <h3 className="text-base font-bold text-slate-900">Admin Account View</h3>
@@ -105,7 +105,7 @@ export const BookingModal = ({ pkg, isOpen, onClose, onBookingSuccess }) => {
           </p>
           <button
             onClick={onClose}
-            className="px-6 py-2.5 bg-[#FAA935] hover:bg-[#E89520] text-white rounded-full font-bold text-xs transition"
+            className="px-6 py-2.5 bg-[#E89520] hover:bg-[#E89520] text-white rounded-full font-bold text-xs transition"
           >
             Back to Dashboard
           </button>
@@ -137,7 +137,7 @@ export const BookingModal = ({ pkg, isOpen, onClose, onBookingSuccess }) => {
     <div className="fixed inset-0 z-50 overflow-y-auto bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-4">
       <div className="relative bg-white rounded-3xl max-w-xl w-full shadow-2xl border border-slate-100 overflow-hidden animate-in fade-in zoom-in-95 duration-200">
         {/* Header */}
-        <div className="relative bg-[#FAA935] p-6 text-white">
+        <div className="relative bg-[#E89520] p-6 text-white">
           <button
             onClick={onClose}
             className="absolute top-5 right-5 text-white/80 hover:text-white p-1 rounded-full hover:bg-white/10 transition"
@@ -169,7 +169,7 @@ export const BookingModal = ({ pkg, isOpen, onClose, onBookingSuccess }) => {
             <div>
               <label className="block text-xs font-semibold text-slate-700 mb-1.5 flex items-center justify-between">
                 <span className="flex items-center gap-1.5">
-                  <Users className="w-3.5 h-3.5 text-[#FAA935]" /> Number of Persons
+                  <Users className="w-3.5 h-3.5 text-[#E89520]" /> Number of Persons
                 </span>
                 <span className="text-[11px] font-normal text-emerald-600">
                   {pkg.availableSeats} available
@@ -177,7 +177,7 @@ export const BookingModal = ({ pkg, isOpen, onClose, onBookingSuccess }) => {
               </label>
               <select
                 {...register("numberOfPersons")}
-                className="w-full bg-slate-50 border border-slate-200 rounded-xl px-3.5 py-2.5 text-sm text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#FAA935] font-medium"
+                className="w-full bg-slate-50 border border-slate-200 rounded-xl px-3.5 py-2.5 text-sm text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#E89520] font-medium"
               >
                 {Array.from({ length: maxAllowed }, (_, i) => i + 1).map((num) => (
                   <option key={num} value={num}>
@@ -192,13 +192,13 @@ export const BookingModal = ({ pkg, isOpen, onClose, onBookingSuccess }) => {
 
             <div>
               <label className="block text-xs font-semibold text-slate-700 mb-1.5 flex items-center gap-1.5">
-                <Calendar className="w-3.5 h-3.5 text-[#FAA935]" /> Travel Date
+                <Calendar className="w-3.5 h-3.5 text-[#E89520]" /> Travel Date
               </label>
               <input
                 type="date"
                 min={defaultDateStr}
                 {...register("travelDate")}
-                className="w-full bg-slate-50 border border-slate-200 rounded-xl px-3.5 py-2.5 text-sm text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#FAA935] font-medium"
+                className="w-full bg-slate-50 border border-slate-200 rounded-xl px-3.5 py-2.5 text-sm text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#E89520] font-medium"
               />
               {errors.travelDate && (
                 <p className="text-[10px] text-rose-600 mt-1">{errors.travelDate.message}</p>
@@ -220,7 +220,7 @@ export const BookingModal = ({ pkg, isOpen, onClose, onBookingSuccess }) => {
                   type="text"
                   {...register("fullName")}
                   placeholder="e.g. John Doe"
-                  className="w-full bg-slate-50 border border-slate-200 rounded-xl px-3 py-2 text-xs text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#FAA935]"
+                  className="w-full bg-slate-50 border border-slate-200 rounded-xl px-3 py-2 text-xs text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#E89520]"
                 />
                 {errors.fullName && (
                   <p className="text-[10px] text-rose-600 mt-0.5">{errors.fullName.message}</p>
@@ -235,7 +235,7 @@ export const BookingModal = ({ pkg, isOpen, onClose, onBookingSuccess }) => {
                   type="text"
                   {...register("phone")}
                   placeholder="e.g. +91 98250 12345"
-                  className="w-full bg-slate-50 border border-slate-200 rounded-xl px-3 py-2 text-xs text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#FAA935]"
+                  className="w-full bg-slate-50 border border-slate-200 rounded-xl px-3 py-2 text-xs text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#E89520]"
                 />
                 {errors.phone && (
                   <p className="text-[10px] text-rose-600 mt-0.5">{errors.phone.message}</p>
@@ -251,7 +251,7 @@ export const BookingModal = ({ pkg, isOpen, onClose, onBookingSuccess }) => {
                 type="email"
                 {...register("email")}
                 placeholder="e.g. john@example.com"
-                className="w-full bg-slate-50 border border-slate-200 rounded-xl px-3 py-2 text-xs text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#FAA935]"
+                className="w-full bg-slate-50 border border-slate-200 rounded-xl px-3 py-2 text-xs text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#E89520]"
               />
               {errors.email && (
                 <p className="text-[10px] text-rose-600 mt-0.5">{errors.email.message}</p>
@@ -266,7 +266,7 @@ export const BookingModal = ({ pkg, isOpen, onClose, onBookingSuccess }) => {
                 type="text"
                 {...register("specialRequests")}
                 placeholder="Airport transfer time, dietary request..."
-                className="w-full bg-slate-50 border border-slate-200 rounded-xl px-3 py-2 text-xs text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#FAA935]"
+                className="w-full bg-slate-50 border border-slate-200 rounded-xl px-3 py-2 text-xs text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#E89520]"
               />
             </div>
           </div>
@@ -287,7 +287,7 @@ export const BookingModal = ({ pkg, isOpen, onClose, onBookingSuccess }) => {
             <div className="pt-2 border-t border-amber-200/80 flex justify-between items-baseline">
               <span className="text-sm font-bold text-slate-900">Total Amount</span>
               <div className="text-right">
-                <span className="text-xl font-black text-[#FAA935]">
+                <span className="text-xl font-black text-[#E89520]">
                   ₹{totalAmount.toLocaleString("en-IN")}
                 </span>
                 <span className="block text-[10px] text-slate-400">All-inclusive pricing</span>
@@ -313,7 +313,7 @@ export const BookingModal = ({ pkg, isOpen, onClose, onBookingSuccess }) => {
             <button
               type="submit"
               disabled={bookingMutation.isPending || pkg.availableSeats === 0}
-              className="px-6 py-2.5 text-xs font-bold text-white bg-[#FAA935] hover:bg-[#E89520] disabled:bg-slate-300 rounded-full shadow-md shadow-amber-500/20 transition flex items-center gap-2"
+              className="px-6 py-2.5 text-xs font-bold text-white bg-[#E89520] hover:bg-[#E89520] disabled:bg-slate-300 rounded-full shadow-md shadow-amber-500/20 transition flex items-center gap-2"
             >
               {bookingMutation.isPending ? (
                 <>
@@ -333,3 +333,5 @@ export const BookingModal = ({ pkg, isOpen, onClose, onBookingSuccess }) => {
     </div>
   );
 };
+
+

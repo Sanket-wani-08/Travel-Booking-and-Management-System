@@ -104,3 +104,4 @@ packageSchema.index({ title: "text", destination: "text", description: "text" })
 
 const Package = mongoose.model("Package", packageSchema);
 export default Package;
+

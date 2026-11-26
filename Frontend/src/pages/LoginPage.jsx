@@ -86,8 +86,8 @@ export const LoginPage = () => {
           <div>
             {/* Header with Plane */}
             <div className="relative text-center mb-6">
-              <div className="flex items-center justify-center gap-1.5 text-[#FAA935] mb-1">
-                <span className="text-3xl font-extrabold tracking-tight font-serif text-[#FAA935]">
+              <div className="flex items-center justify-center gap-1.5 text-[#E89520] mb-1">
+                <span className="text-3xl font-extrabold tracking-tight font-serif text-[#E89520]">
                   Welcome
                 </span>
                 <Plane className="w-5 h-5 rotate-45 ml-1 animate-bounce" />
@@ -102,14 +102,14 @@ export const LoginPage = () => {
                 <button
                   type="button"
                   onClick={fillUserDemo}
-                  className="px-2.5 py-1 bg-white hover:bg-amber-100 text-[#FAA935] hover:text-[#E89520] border border-amber-200 text-[11px] font-bold rounded-lg transition"
+                  className="px-2.5 py-1 bg-white hover:bg-amber-100 text-[#E89520] hover:text-[#E89520] border border-amber-200 text-[11px] font-bold rounded-lg transition"
                 >
                   Fill User
                 </button>
                 <button
                   type="button"
                   onClick={fillAdminDemo}
-                  className="px-2.5 py-1 bg-[#FAA935] hover:bg-[#E89520] text-white text-[11px] font-bold rounded-lg transition"
+                  className="px-2.5 py-1 bg-[#E89520] hover:bg-[#E89520] text-white text-[11px] font-bold rounded-lg transition"
                 >
                   Fill Admin
                 </button>
@@ -132,7 +132,7 @@ export const LoginPage = () => {
                   placeholder="Enter Email or Username"
                   className={`w-full px-4 py-3 bg-white border ${
                     errors.email ? "border-rose-400" : "border-slate-200"
-                  } rounded-xl text-xs text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#FAA935] placeholder-slate-400 font-medium shadow-2xs`}
+                  } rounded-xl text-xs text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#E89520] placeholder-slate-400 font-medium shadow-2xs`}
                 />
                 {errors.email && (
                   <p className="text-[11px] text-rose-600 mt-1 font-medium">
@@ -148,7 +148,7 @@ export const LoginPage = () => {
                   placeholder="Enter Password"
                   className={`w-full px-4 py-3 bg-white border ${
                     errors.password ? "border-rose-400" : "border-slate-200"
-                  } rounded-xl text-xs text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#FAA935] placeholder-slate-400 font-medium shadow-2xs`}
+                  } rounded-xl text-xs text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#E89520] placeholder-slate-400 font-medium shadow-2xs`}
                 />
                 {errors.password && (
                   <p className="text-[11px] text-rose-600 mt-1 font-medium">
@@ -158,7 +158,7 @@ export const LoginPage = () => {
               </div>
 
               <div className="text-right">
-                <span className="text-[11px] text-slate-400 hover:text-[#FAA935] cursor-pointer">
+                <span className="text-[11px] text-slate-400 hover:text-[#E89520] cursor-pointer">
                   Forgot your password?
                 </span>
               </div>
@@ -166,7 +166,7 @@ export const LoginPage = () => {
               <button
                 type="submit"
                 disabled={isSubmitting}
-                className="w-full py-3.5 bg-[#FAA935] hover:bg-[#E89520] disabled:bg-slate-300 text-white font-bold text-xs uppercase tracking-wider rounded-xl shadow-md shadow-amber-500/30 transition duration-200 flex items-center justify-center gap-2"
+                className="w-full py-3.5 bg-[#E89520] hover:bg-[#E89520] disabled:bg-slate-300 text-white font-bold text-xs uppercase tracking-wider rounded-xl shadow-md shadow-amber-500/30 transition duration-200 flex items-center justify-center gap-2"
               >
                 {isSubmitting ? (
                   <div className="w-4 h-4 border-2 border-white/30 border-t-white rounded-full animate-spin"></div>
@@ -209,14 +209,14 @@ export const LoginPage = () => {
 
             <p className="text-center text-xs text-slate-500 mt-4">
               Don't have account?{" "}
-              <Link to="/register" className="font-bold text-[#FAA935] hover:text-[#E89520]">
+              <Link to="/register" className="font-bold text-[#E89520] hover:text-[#E89520]">
                 Register Here
               </Link>
             </p>
           </div>
 
           {/* Landmarks Silhouette Illustration */}
-          <div className="mt-8 flex justify-between items-end opacity-25 px-4 pointer-events-none select-none text-[#FAA935]">
+          <div className="mt-8 flex justify-between items-end opacity-25 px-4 pointer-events-none select-none text-[#E89520]">
             <svg className="w-16 h-12" viewBox="0 0 100 80" fill="currentColor">
               <path d="M50 0 C45 20 40 30 35 40 L35 80 L65 80 L65 40 C60 30 55 20 50 0 Z" />
               <rect x="25" y="40" width="10" height="40" />
@@ -231,3 +231,5 @@ export const LoginPage = () => {
     </div>
   );
 };
+
+

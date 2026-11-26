@@ -212,7 +212,7 @@ export const AdminDashboardPage = () => {
       {/* Header */}
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-slate-200 pb-6">
         <div>
-          <span className="text-xs font-bold uppercase tracking-wider text-[#FAA935]">
+          <span className="text-xs font-bold uppercase tracking-wider text-[#E89520]">
             Control Center • Kalol, Gujarat, India
           </span>
           <h1 className="text-3xl font-black text-slate-900 tracking-tight">
@@ -225,7 +225,7 @@ export const AdminDashboardPage = () => {
 
         <button
           onClick={openAddPackageModal}
-          className="bg-[#FAA935] hover:bg-[#E89520] text-white font-bold text-xs px-5 py-3 rounded-full shadow-md shadow-amber-500/20 transition flex items-center gap-2 self-start sm:self-auto"
+          className="bg-[#E89520] hover:bg-[#E89520] text-white font-bold text-xs px-5 py-3 rounded-full shadow-md shadow-amber-500/20 transition flex items-center gap-2 self-start sm:self-auto"
         >
           <Plus className="w-4 h-4" /> Add New Tour Package
         </button>
@@ -248,7 +248,7 @@ export const AdminDashboardPage = () => {
         <div className="bg-white p-5 rounded-3xl border border-slate-100 shadow-sm space-y-2">
           <div className="flex items-center justify-between">
             <span className="text-xs font-semibold text-slate-500">Total Packages</span>
-            <div className="w-9 h-9 rounded-xl bg-amber-50 text-[#FAA935] flex items-center justify-center">
+            <div className="w-9 h-9 rounded-xl bg-amber-50 text-[#E89520] flex items-center justify-center">
               <Package className="w-4 h-4" />
             </div>
           </div>
@@ -272,7 +272,7 @@ export const AdminDashboardPage = () => {
         <div className="bg-white p-5 rounded-3xl border border-slate-100 shadow-sm space-y-2">
           <div className="flex items-center justify-between">
             <span className="text-xs font-semibold text-slate-500">Pending Bookings</span>
-            <div className="w-9 h-9 rounded-xl bg-amber-100 text-[#FAA935] flex items-center justify-center">
+            <div className="w-9 h-9 rounded-xl bg-amber-100 text-[#E89520] flex items-center justify-center">
               <Clock className="w-4 h-4" />
             </div>
           </div>
@@ -288,7 +288,7 @@ export const AdminDashboardPage = () => {
               <TrendingUp className="w-4 h-4" />
             </div>
           </div>
-          <p className="text-2xl font-extrabold text-[#FAA935]">
+          <p className="text-2xl font-extrabold text-[#E89520]">
             ₹{(stats?.revenue || 0).toLocaleString("en-IN")}
           </p>
         </div>
@@ -298,7 +298,7 @@ export const AdminDashboardPage = () => {
       {categoryStats.length > 0 && (
         <div className="bg-slate-50/80 p-6 rounded-3xl border border-slate-100 space-y-4">
           <h3 className="text-sm font-bold text-slate-900 flex items-center gap-2">
-            <TrendingUp className="w-4 h-4 text-[#FAA935]" /> Inventory Distribution by Category
+            <TrendingUp className="w-4 h-4 text-[#E89520]" /> Inventory Distribution by Category
           </h3>
           <div className="grid grid-cols-2 sm:grid-cols-4 md:grid-cols-7 gap-3">
             {categoryStats.map((cat, i) => (
@@ -306,7 +306,7 @@ export const AdminDashboardPage = () => {
                 <span className="text-[11px] font-bold text-slate-700 block truncate">
                   {cat._id}
                 </span>
-                <span className="text-lg font-black text-[#FAA935] block mt-1">
+                <span className="text-lg font-black text-[#E89520] block mt-1">
                   {cat.count} <span className="text-[10px] font-normal text-slate-400">pkgs</span>
                 </span>
                 <span className="text-[10px] text-slate-500">
@@ -324,7 +324,7 @@ export const AdminDashboardPage = () => {
           onClick={() => setActiveTab("packages")}
           className={`pb-3 text-sm font-bold transition border-b-2 flex items-center gap-2 ${
             activeTab === "packages"
-              ? "border-[#FAA935] text-[#FAA935]"
+              ? "border-[#E89520] text-[#E89520]"
               : "border-transparent text-slate-500 hover:text-slate-800"
           }`}
         >
@@ -334,7 +334,7 @@ export const AdminDashboardPage = () => {
           onClick={() => setActiveTab("bookings")}
           className={`pb-3 text-sm font-bold transition border-b-2 flex items-center gap-2 ${
             activeTab === "bookings"
-              ? "border-[#FAA935] text-[#FAA935]"
+              ? "border-[#E89520] text-[#E89520]"
               : "border-transparent text-slate-500 hover:text-slate-800"
           }`}
         >
@@ -452,7 +452,7 @@ export const AdminDashboardPage = () => {
         <div className="space-y-4">
           {/* Admin Calling & Acceptance Workflow Notice */}
           <div className="bg-amber-50/80 border border-amber-200 rounded-2xl p-4 flex items-start gap-3">
-            <div className="w-9 h-9 rounded-full bg-[#FAA935] text-white flex items-center justify-center shrink-0 mt-0.5 shadow-sm">
+            <div className="w-9 h-9 rounded-full bg-[#E89520] text-white flex items-center justify-center shrink-0 mt-0.5 shadow-sm">
               <PhoneCall className="w-4 h-4" />
             </div>
             <div>
@@ -473,7 +473,7 @@ export const AdminDashboardPage = () => {
                 placeholder="Search user, email, or package..."
                 value={bookingSearch}
                 onChange={(e) => setBookingSearch(e.target.value)}
-                className="w-full pl-9 pr-3 py-1.5 bg-slate-50 border border-slate-200 rounded-xl text-xs text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#FAA935]"
+                className="w-full pl-9 pr-3 py-1.5 bg-slate-50 border border-slate-200 rounded-xl text-xs text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#E89520]"
               />
             </div>
 
@@ -681,7 +681,7 @@ export const AdminDashboardPage = () => {
                     value={packageFormData.title}
                     onChange={(e) => setPackageFormData({ ...packageFormData, title: e.target.value })}
                     placeholder="e.g. Goa Beach Holiday"
-                    className="w-full bg-slate-50 border border-slate-200 rounded-xl px-3 py-2 text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#FAA935]"
+                    className="w-full bg-slate-50 border border-slate-200 rounded-xl px-3 py-2 text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#E89520]"
                   />
                 </div>
 
@@ -693,7 +693,7 @@ export const AdminDashboardPage = () => {
                     value={packageFormData.destination}
                     onChange={(e) => setPackageFormData({ ...packageFormData, destination: e.target.value })}
                     placeholder="e.g. Goa, India"
-                    className="w-full bg-slate-50 border border-slate-200 rounded-xl px-3 py-2 text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#FAA935]"
+                    className="w-full bg-slate-50 border border-slate-200 rounded-xl px-3 py-2 text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#E89520]"
                   />
                 </div>
               </div>
@@ -704,7 +704,7 @@ export const AdminDashboardPage = () => {
                   <select
                     value={packageFormData.category}
                     onChange={(e) => setPackageFormData({ ...packageFormData, category: e.target.value })}
-                    className="w-full bg-slate-50 border border-slate-200 rounded-xl px-3 py-2 text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#FAA935]"
+                    className="w-full bg-slate-50 border border-slate-200 rounded-xl px-3 py-2 text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#E89520]"
                   >
                     <option value="Beach">Beach</option>
                     <option value="Honeymoon">Honeymoon</option>
@@ -726,7 +726,7 @@ export const AdminDashboardPage = () => {
                     value={packageFormData.price}
                     onChange={(e) => setPackageFormData({ ...packageFormData, price: e.target.value })}
                     placeholder="18000"
-                    className="w-full bg-slate-50 border border-slate-200 rounded-xl px-3 py-2 text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#FAA935]"
+                    className="w-full bg-slate-50 border border-slate-200 rounded-xl px-3 py-2 text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#E89520]"
                   />
                 </div>
 
@@ -739,7 +739,7 @@ export const AdminDashboardPage = () => {
                     value={packageFormData.duration}
                     onChange={(e) => setPackageFormData({ ...packageFormData, duration: e.target.value })}
                     placeholder="5"
-                    className="w-full bg-slate-50 border border-slate-200 rounded-xl px-3 py-2 text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#FAA935]"
+                    className="w-full bg-slate-50 border border-slate-200 rounded-xl px-3 py-2 text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#E89520]"
                   />
                 </div>
 
@@ -752,7 +752,7 @@ export const AdminDashboardPage = () => {
                     value={packageFormData.availableSeats}
                     onChange={(e) => setPackageFormData({ ...packageFormData, availableSeats: e.target.value })}
                     placeholder="10"
-                    className="w-full bg-slate-50 border border-slate-200 rounded-xl px-3 py-2 text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#FAA935]"
+                    className="w-full bg-slate-50 border border-slate-200 rounded-xl px-3 py-2 text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#E89520]"
                   />
                 </div>
               </div>
@@ -765,7 +765,7 @@ export const AdminDashboardPage = () => {
                   value={packageFormData.description}
                   onChange={(e) => setPackageFormData({ ...packageFormData, description: e.target.value })}
                   placeholder="Detailed tour overview and itinerary..."
-                  className="w-full bg-slate-50 border border-slate-200 rounded-xl px-3 py-2 text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#FAA935]"
+                  className="w-full bg-slate-50 border border-slate-200 rounded-xl px-3 py-2 text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#E89520]"
                 ></textarea>
               </div>
 
@@ -776,7 +776,7 @@ export const AdminDashboardPage = () => {
                   value={packageFormData.images}
                   onChange={(e) => setPackageFormData({ ...packageFormData, images: e.target.value })}
                   placeholder="https://images.unsplash.com/..., https://..."
-                  className="w-full bg-slate-50 border border-slate-200 rounded-xl px-3 py-2 text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#FAA935]"
+                  className="w-full bg-slate-50 border border-slate-200 rounded-xl px-3 py-2 text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#E89520]"
                 />
               </div>
 
@@ -787,7 +787,7 @@ export const AdminDashboardPage = () => {
                   value={packageFormData.highlights}
                   onChange={(e) => setPackageFormData({ ...packageFormData, highlights: e.target.value })}
                   placeholder="Private Pool, Breakfast Included, Sunset Cruise"
-                  className="w-full bg-slate-50 border border-slate-200 rounded-xl px-3 py-2 text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#FAA935]"
+                  className="w-full bg-slate-50 border border-slate-200 rounded-xl px-3 py-2 text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#E89520]"
                 />
               </div>
 
@@ -802,7 +802,7 @@ export const AdminDashboardPage = () => {
                 <button
                   type="submit"
                   disabled={savePackageMutation.isPending}
-                  className="px-6 py-2 bg-[#FAA935] hover:bg-[#E89520] text-white font-bold rounded-full shadow-xs"
+                  className="px-6 py-2 bg-[#E89520] hover:bg-[#E89520] text-white font-bold rounded-full shadow-xs"
                 >
                   {savePackageMutation.isPending ? "Saving..." : editingPackage ? "Save Changes" : "Create Package"}
                 </button>
@@ -814,3 +814,5 @@ export const AdminDashboardPage = () => {
     </div>
   );
 };
+
+

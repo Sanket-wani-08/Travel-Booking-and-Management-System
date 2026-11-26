@@ -250,3 +250,4 @@ export const cancelBooking = async (req, res, next) => {
     next(error);
   }
 };
+

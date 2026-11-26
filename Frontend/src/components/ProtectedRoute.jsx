@@ -9,7 +9,7 @@ export const ProtectedRoute = ({ children }) => {
   if (loading) {
     return (
       <div className="min-h-screen flex items-center justify-center bg-slate-50">
-        <div className="animate-spin rounded-full h-10 w-10 border-b-2 border-[#FAA935]"></div>
+        <div className="animate-spin rounded-full h-10 w-10 border-b-2 border-[#E89520]"></div>
       </div>
     );
   }
@@ -33,7 +33,7 @@ export const AdminRoute = ({ children }) => {
   if (loading) {
     return (
       <div className="min-h-screen flex items-center justify-center bg-slate-50">
-        <div className="animate-spin rounded-full h-10 w-10 border-b-2 border-[#FAA935]"></div>
+        <div className="animate-spin rounded-full h-10 w-10 border-b-2 border-[#E89520]"></div>
       </div>
     );
   }
@@ -48,3 +48,5 @@ export const AdminRoute = ({ children }) => {
 
   return children;
 };
+
+

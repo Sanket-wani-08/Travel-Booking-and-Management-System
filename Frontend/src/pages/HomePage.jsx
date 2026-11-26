@@ -49,14 +49,14 @@ export const HomePage = () => {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
           {/* Left Text & Search */}
           <div className="lg:col-span-7 space-y-6">
-            <div className="inline-flex items-center gap-2 bg-[#FAA935]/15 text-[#E89520] px-4 py-1.5 rounded-full text-xs font-bold font-serif tracking-wide">
+            <div className="inline-flex items-center gap-2 bg-[#E89520]/15 text-[#E89520] px-4 py-1.5 rounded-full text-xs font-bold font-serif tracking-wide">
               <span>Know Before You Go</span>
               <span className="text-base">🌍</span>
             </div>
 
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-black text-slate-900 tracking-tight leading-tight">
               Traveling opens the door to creating{" "}
-              <span className="text-[#FAA935]">memories</span>
+              <span className="text-[#E89520]">memories</span>
             </h1>
 
             <p className="text-sm sm:text-base text-slate-500 max-w-xl leading-relaxed">
@@ -71,7 +71,7 @@ export const HomePage = () => {
               >
                 {/* Location */}
                 <div className="flex items-center gap-2.5 px-4 py-2 flex-1 w-full border-b sm:border-b-0 sm:border-r border-slate-100">
-                  <MapPin className="w-5 h-5 text-[#FAA935] shrink-0" />
+                  <MapPin className="w-5 h-5 text-[#E89520] shrink-0" />
                   <div className="w-full text-left">
                     <span className="block text-[10px] font-bold text-slate-400 uppercase">
                       Location
@@ -88,7 +88,7 @@ export const HomePage = () => {
 
                 {/* Distance */}
                 <div className="flex items-center gap-2.5 px-4 py-2 w-full sm:w-36 border-b sm:border-b-0 sm:border-r border-slate-100">
-                  <Navigation className="w-5 h-5 text-[#FAA935] shrink-0" />
+                  <Navigation className="w-5 h-5 text-[#E89520] shrink-0" />
                   <div className="w-full text-left">
                     <span className="block text-[10px] font-bold text-slate-400 uppercase">
                       Distance
@@ -105,7 +105,7 @@ export const HomePage = () => {
 
                 {/* Max People */}
                 <div className="flex items-center gap-2.5 px-4 py-2 w-full sm:w-36">
-                  <Users className="w-5 h-5 text-[#FAA935] shrink-0" />
+                  <Users className="w-5 h-5 text-[#E89520] shrink-0" />
                   <div className="w-full text-left">
                     <span className="block text-[10px] font-bold text-slate-400 uppercase">
                       Max People
@@ -124,7 +124,7 @@ export const HomePage = () => {
                 {/* Orange Search Button */}
                 <button
                   type="submit"
-                  className="w-full sm:w-12 h-12 bg-[#FAA935] hover:bg-[#E89520] text-white rounded-full flex items-center justify-center shadow-lg shadow-amber-500/30 transition shrink-0 transform hover:scale-105"
+                  className="w-full sm:w-12 h-12 bg-[#E89520] hover:bg-[#E89520] text-white rounded-full flex items-center justify-center shadow-lg shadow-amber-500/30 transition shrink-0 transform hover:scale-105"
                   aria-label="Search Packages"
                 >
                   <Search className="w-5 h-5" />
@@ -164,7 +164,7 @@ export const HomePage = () => {
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-4 gap-8 items-center">
           <div>
-            <span className="text-xs font-bold font-serif uppercase tracking-wider text-[#FAA935]">
+            <span className="text-xs font-bold font-serif uppercase tracking-wider text-[#E89520]">
               What we serve
             </span>
             <h2 className="text-2xl sm:text-3xl font-black text-slate-900 tracking-tight mt-1">
@@ -174,7 +174,7 @@ export const HomePage = () => {
 
           {/* Service Card 1: Calculate Weather */}
           <div className="bg-white p-6 rounded-3xl border border-slate-100 shadow-sm hover:shadow-md transition text-left space-y-3">
-            <div className="w-12 h-12 rounded-full bg-[#FAA935]/15 text-[#FAA935] flex items-center justify-center">
+            <div className="w-12 h-12 rounded-full bg-[#E89520]/15 text-[#E89520] flex items-center justify-center">
               <CloudSun className="w-6 h-6" />
             </div>
             <h3 className="text-base font-bold text-slate-900">Calculate Weather</h3>
@@ -185,7 +185,7 @@ export const HomePage = () => {
 
           {/* Service Card 2: Best Tour Guide */}
           <div className="bg-white p-6 rounded-3xl border border-slate-100 shadow-sm hover:shadow-md transition text-left space-y-3">
-            <div className="w-12 h-12 rounded-full bg-[#FAA935]/15 text-[#FAA935] flex items-center justify-center">
+            <div className="w-12 h-12 rounded-full bg-[#E89520]/15 text-[#E89520] flex items-center justify-center">
               <Compass className="w-6 h-6" />
             </div>
             <h3 className="text-base font-bold text-slate-900">Best Tour Guide</h3>
@@ -196,7 +196,7 @@ export const HomePage = () => {
 
           {/* Service Card 3: Customization */}
           <div className="bg-white p-6 rounded-3xl border border-slate-100 shadow-sm hover:shadow-md transition text-left space-y-3">
-            <div className="w-12 h-12 rounded-full bg-[#FAA935]/15 text-[#FAA935] flex items-center justify-center">
+            <div className="w-12 h-12 rounded-full bg-[#E89520]/15 text-[#E89520] flex items-center justify-center">
               <Sliders className="w-6 h-6" />
             </div>
             <h3 className="text-base font-bold text-slate-900">Customization</h3>
@@ -211,7 +211,7 @@ export const HomePage = () => {
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col sm:flex-row items-start sm:items-end justify-between mb-8 gap-4">
           <div>
-            <span className="text-xs font-bold font-serif uppercase tracking-wider text-[#FAA935]">
+            <span className="text-xs font-bold font-serif uppercase tracking-wider text-[#E89520]">
               Explore
             </span>
             <h2 className="text-2xl sm:text-3xl font-black text-slate-900 tracking-tight mt-1">
@@ -220,7 +220,7 @@ export const HomePage = () => {
           </div>
           <Link
             to="/packages"
-            className="text-xs font-bold text-[#FAA935] hover:text-[#E89520] flex items-center gap-1.5 transition"
+            className="text-xs font-bold text-[#E89520] hover:text-[#E89520] flex items-center gap-1.5 transition"
           >
             Explore All Tours <ArrowRight className="w-4 h-4" />
           </Link>
@@ -248,7 +248,7 @@ export const HomePage = () => {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
           {/* Left Text & Stats */}
           <div className="lg:col-span-7 space-y-6">
-            <div className="inline-block bg-[#FAA935]/15 text-[#E89520] px-4 py-1 rounded-full text-xs font-bold font-serif">
+            <div className="inline-block bg-[#E89520]/15 text-[#E89520] px-4 py-1 rounded-full text-xs font-bold font-serif">
               Experience
             </div>
 
@@ -263,21 +263,21 @@ export const HomePage = () => {
 
             {/* 3 Orange Stat Blocks from  */}
             <div className="grid grid-cols-3 gap-4 pt-4 max-w-md">
-              <div className="bg-[#FAA935] text-white p-4 rounded-2xl text-center shadow-lg shadow-amber-500/20">
+              <div className="bg-[#E89520] text-white p-4 rounded-2xl text-center shadow-lg shadow-amber-500/20">
                 <span className="text-2xl sm:text-3xl font-extrabold block">12k+</span>
                 <span className="text-[11px] font-medium opacity-90 block mt-1">
                   Successful Trips
                 </span>
               </div>
 
-              <div className="bg-[#FAA935] text-white p-4 rounded-2xl text-center shadow-lg shadow-amber-500/20">
+              <div className="bg-[#E89520] text-white p-4 rounded-2xl text-center shadow-lg shadow-amber-500/20">
                 <span className="text-2xl sm:text-3xl font-extrabold block">2k+</span>
                 <span className="text-[11px] font-medium opacity-90 block mt-1">
                   Regular Clients
                 </span>
               </div>
 
-              <div className="bg-[#FAA935] text-white p-4 rounded-2xl text-center shadow-lg shadow-amber-500/20">
+              <div className="bg-[#E89520] text-white p-4 rounded-2xl text-center shadow-lg shadow-amber-500/20">
                 <span className="text-2xl sm:text-3xl font-extrabold block">15+</span>
                 <span className="text-[11px] font-medium opacity-90 block mt-1">
                   Years Experience
@@ -289,7 +289,7 @@ export const HomePage = () => {
           {/* Right Image: Traveller in Orange Circle Graphic */}
           <div className="lg:col-span-5 flex justify-center">
             <div className="relative w-72 h-72 sm:w-80 sm:h-80">
-              <div className="absolute inset-0 rounded-full border-4 border-[#FAA935] scale-105"></div>
+              <div className="absolute inset-0 rounded-full border-4 border-[#E89520] scale-105"></div>
               <div className="w-full h-full rounded-full overflow-hidden shadow-2xl relative z-10">
                 <img
                   src="https://images.unsplash.com/photo-1527631746610-bca00a040d60?auto=format&fit=crop&w=800&q=80"
@@ -305,7 +305,7 @@ export const HomePage = () => {
       {/* 5. "GALLERY" -> "VISIT OUR CUSTOMERS TOUR GALLERY" */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="mb-8">
-          <div className="inline-block bg-[#FAA935]/15 text-[#E89520] px-4 py-1 rounded-full text-xs font-bold font-serif mb-2">
+          <div className="inline-block bg-[#E89520]/15 text-[#E89520] px-4 py-1 rounded-full text-xs font-bold font-serif mb-2">
             Gallery
           </div>
           <h2 className="text-2xl sm:text-3xl font-black text-slate-900 tracking-tight">
@@ -348,7 +348,7 @@ export const HomePage = () => {
       {/* 6. "FANS LOVE" -> "WHAT OUR FANS SAY ABOUT US" */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="mb-8">
-          <div className="inline-block bg-[#FAA935]/15 text-[#E89520] px-4 py-1 rounded-full text-xs font-bold font-serif mb-2">
+          <div className="inline-block bg-[#E89520]/15 text-[#E89520] px-4 py-1 rounded-full text-xs font-bold font-serif mb-2">
             Fans Love
           </div>
           <h2 className="text-2xl sm:text-3xl font-black text-slate-900 tracking-tight">
@@ -419,3 +419,5 @@ export const HomePage = () => {
     </div>
   );
 };
+
+

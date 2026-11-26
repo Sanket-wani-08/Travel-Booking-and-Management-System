@@ -33,7 +33,7 @@ function App() {
     <QueryClientProvider client={queryClient}>
       <Router>
         <AuthProvider>
-          <div className="min-h-screen flex flex-col bg-slate-50 text-slate-900 selection:bg-[#FAA935] selection:text-white">
+          <div className="min-h-screen flex flex-col bg-slate-50 text-slate-900 selection:bg-[#E89520] selection:text-white">
             <Navbar />
             <main className="flex-1">
               <Routes>
@@ -79,3 +79,5 @@ function App() {
 }
 
 export default App;
+
+

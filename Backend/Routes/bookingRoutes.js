@@ -19,3 +19,4 @@ router.get("/:id", getBookingById);
 router.patch("/:id/cancel", cancelBooking);
 
 export default router;
+

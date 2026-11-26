@@ -224,3 +224,4 @@ export const updateBookingStatus = async (req, res, next) => {
     next(error);
   }
 };
+

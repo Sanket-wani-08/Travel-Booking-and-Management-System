@@ -109,13 +109,13 @@ export const PackagesPage = () => {
         />
         <div className="absolute inset-0 bg-gradient-to-b from-black/50 via-black/25 to-black/60"></div>
         <div className="absolute inset-0 flex flex-col items-center justify-center text-center px-4 z-10">
-          <span className="text-xs sm:text-sm font-extrabold uppercase tracking-widest text-[#FAA935] mb-2 drop-shadow-md">
+          <span className="text-xs sm:text-sm font-extrabold uppercase tracking-widest text-[#E89520] mb-2 drop-shadow-md">
             Explore Handcrafted Destinations
           </span>
           <h1 className="text-4xl sm:text-5xl lg:text-6xl font-black text-white tracking-tight drop-shadow-lg">
             All Tours
           </h1>
-          <div className="w-16 h-1 bg-[#FAA935] rounded-full mt-3 shadow-sm"></div>
+          <div className="w-16 h-1 bg-[#E89520] rounded-full mt-3 shadow-sm"></div>
         </div>
       </div>
 
@@ -123,7 +123,7 @@ export const PackagesPage = () => {
       <div className="max-w-4xl mx-auto px-4 -mt-10 sm:-mt-12 relative z-20">
         <div className="bg-white p-3 rounded-full shadow-2xl border border-slate-100 flex flex-col sm:flex-row items-center gap-2">
           <div className="flex items-center gap-2.5 px-4 py-2 flex-1 w-full border-b sm:border-b-0 sm:border-r border-slate-100">
-            <MapPin className="w-5 h-5 text-[#FAA935] shrink-0" />
+            <MapPin className="w-5 h-5 text-[#E89520] shrink-0" />
             <div className="w-full text-left">
               <span className="block text-[10px] font-bold text-slate-400 uppercase">
                 Location
@@ -142,7 +142,7 @@ export const PackagesPage = () => {
           </div>
 
           <div className="flex items-center gap-2.5 px-4 py-2 w-full sm:w-44 border-b sm:border-b-0 sm:border-r border-slate-100">
-            <span className="text-[#FAA935] font-bold text-sm">₹</span>
+            <span className="text-[#E89520] font-bold text-sm">₹</span>
             <div className="w-full text-left">
               <span className="block text-[10px] font-bold text-slate-400 uppercase">
                 Max Price
@@ -162,7 +162,7 @@ export const PackagesPage = () => {
 
           <button
             type="button"
-            className="w-full sm:w-12 h-12 bg-[#FAA935] hover:bg-[#E89520] text-white rounded-full flex items-center justify-center shadow-lg shadow-amber-500/30 transition shrink-0"
+            className="w-full sm:w-12 h-12 bg-[#E89520] hover:bg-[#E89520] text-white rounded-full flex items-center justify-center shadow-lg shadow-amber-500/30 transition shrink-0"
             aria-label="Search"
           >
             <Search className="w-5 h-5" />
@@ -174,7 +174,7 @@ export const PackagesPage = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-slate-100 pb-4">
           <div>
-            <span className="text-xs font-bold font-serif uppercase tracking-wider text-[#FAA935]">
+            <span className="text-xs font-bold font-serif uppercase tracking-wider text-[#E89520]">
               Explore Destinations
             </span>
             <h2 className="text-2xl sm:text-3xl font-black text-slate-900 tracking-tight">
@@ -185,7 +185,7 @@ export const PackagesPage = () => {
           {/* Sort Selector */}
           <div className="flex items-center gap-3">
             <div className="flex items-center gap-2 bg-slate-50 border border-slate-200 px-3 py-2 rounded-xl text-xs font-semibold text-slate-700">
-              <ArrowUpDown className="w-4 h-4 text-[#FAA935]" />
+              <ArrowUpDown className="w-4 h-4 text-[#E89520]" />
               <select
                 value={sort}
                 onChange={(e) => {
@@ -214,7 +214,7 @@ export const PackagesPage = () => {
               }}
               className={`text-xs px-4 py-2 rounded-full font-bold transition ${
                 category === cat
-                  ? "bg-[#FAA935] text-white shadow-md shadow-amber-500/20"
+                  ? "bg-[#E89520] text-white shadow-md shadow-amber-500/20"
                   : "bg-slate-100 text-slate-600 hover:bg-slate-200"
               }`}
             >
@@ -241,7 +241,7 @@ export const PackagesPage = () => {
           </div>
         ) : packages.length === 0 ? (
           <div className="bg-slate-50 rounded-3xl p-12 text-center border border-slate-100 space-y-4">
-            <div className="w-16 h-16 rounded-full bg-amber-100 text-[#FAA935] flex items-center justify-center mx-auto text-2xl">
+            <div className="w-16 h-16 rounded-full bg-amber-100 text-[#E89520] flex items-center justify-center mx-auto text-2xl">
               ✈️
             </div>
             <h3 className="text-lg font-bold text-slate-900">No tours match your criteria</h3>
@@ -250,7 +250,7 @@ export const PackagesPage = () => {
             </p>
             <button
               onClick={handleClearFilters}
-              className="px-5 py-2.5 bg-[#FAA935] text-white text-xs font-bold rounded-full shadow-md"
+              className="px-5 py-2.5 bg-[#E89520] text-white text-xs font-bold rounded-full shadow-md"
             >
               Show All Tours
             </button>
@@ -280,7 +280,7 @@ export const PackagesPage = () => {
                     onClick={() => setPage(p)}
                     className={`w-8 h-8 rounded-full text-xs font-bold transition ${
                       page === p
-                        ? "bg-[#FAA935] text-white shadow-md shadow-amber-500/20"
+                        ? "bg-[#E89520] text-white shadow-md shadow-amber-500/20"
                         : "border border-slate-200 text-slate-700 hover:bg-slate-50"
                     }`}
                   >
@@ -310,3 +310,5 @@ export const PackagesPage = () => {
     </div>
   );
 };
+
+

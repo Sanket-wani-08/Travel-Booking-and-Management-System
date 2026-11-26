@@ -29,7 +29,7 @@ export const PackageCard = ({ pkg, onBookClick }) => {
         <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent"></div>
 
         {/* Category Pill */}
-        <span className="absolute top-4 left-4 bg-[#FAA935] text-white text-[11px] font-bold px-3 py-1 rounded-full shadow-xs uppercase tracking-wider">
+        <span className="absolute top-4 left-4 bg-[#E89520] text-white text-[11px] font-bold px-3 py-1 rounded-full shadow-xs uppercase tracking-wider">
           {pkg.category}
         </span>
 
@@ -53,11 +53,11 @@ export const PackageCard = ({ pkg, onBookClick }) => {
         {/* Destination Script Name in Banner Footer */}
         <div className="absolute bottom-3 left-4 right-4 flex items-center justify-between text-white text-xs font-medium">
           <span className="flex items-center gap-1 font-bold text-sm drop-shadow-md">
-            <MapPin className="w-4 h-4 text-[#FAA935]" />
+            <MapPin className="w-4 h-4 text-[#E89520]" />
             {pkg.destination}
           </span>
           <span className="flex items-center gap-1 bg-black/40 backdrop-blur-md px-2.5 py-0.5 rounded-full text-[11px]">
-            <Clock className="w-3 h-3 text-[#FAA935]" />
+            <Clock className="w-3 h-3 text-[#E89520]" />
             {pkg.duration} Days
           </span>
         </div>
@@ -68,8 +68,8 @@ export const PackageCard = ({ pkg, onBookClick }) => {
         <div>
           {/* Rating */}
           <div className="flex items-center gap-1.5 mb-2">
-            <div className="flex items-center text-[#FAA935]">
-              <Star className="w-4 h-4 fill-[#FAA935]" />
+            <div className="flex items-center text-[#E89520]">
+              <Star className="w-4 h-4 fill-[#E89520]" />
             </div>
             <span className="text-xs font-bold text-slate-800">
               {pkg.rating?.toFixed(1) || "4.8"}
@@ -81,7 +81,7 @@ export const PackageCard = ({ pkg, onBookClick }) => {
 
           {/* Title */}
           <Link to={`/packages/${pkg._id}`}>
-            <h3 className="text-base font-bold text-slate-900 group-hover:text-[#FAA935] transition line-clamp-1 mb-1.5">
+            <h3 className="text-base font-bold text-slate-900 group-hover:text-[#E89520] transition line-clamp-1 mb-1.5">
               {pkg.title}
             </h3>
           </Link>
@@ -107,7 +107,7 @@ export const PackageCard = ({ pkg, onBookClick }) => {
           <div className="flex items-center gap-1.5">
             <Link
               to={`/packages/${pkg._id}`}
-              className="text-xs font-semibold text-slate-600 hover:text-[#FAA935] px-2.5 py-2 rounded-xl transition"
+              className="text-xs font-semibold text-slate-600 hover:text-[#E89520] px-2.5 py-2 rounded-xl transition"
             >
               Details
             </Link>
@@ -120,7 +120,7 @@ export const PackageCard = ({ pkg, onBookClick }) => {
                   ? "bg-slate-800 hover:bg-slate-900 text-white"
                   : isSoldOut
                   ? "bg-slate-200 text-slate-400 cursor-not-allowed"
-                  : "bg-[#FAA935] hover:bg-[#E89520] text-white shadow-amber-500/20"
+                  : "bg-[#E89520] hover:bg-[#E89520] text-white shadow-amber-500/20"
               }`}
             >
               {isAdmin ? "Admin View" : isSoldOut ? "Sold Out" : "Book Now"}
@@ -131,3 +131,5 @@ export const PackageCard = ({ pkg, onBookClick }) => {
     </div>
   );
 };
+
+

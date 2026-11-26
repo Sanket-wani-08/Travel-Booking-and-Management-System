@@ -22,3 +22,4 @@ router.delete("/:id", protect, adminOnly, deletePackage);
 router.patch("/:id/status", protect, adminOnly, togglePackageStatus);
 
 export default router;
+

@@ -123,7 +123,7 @@ export const UserDashboardPage = () => {
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-8 bg-white">
       {/* Top Banner with User Greeting */}
-      <div className="bg-[#FAA935] rounded-3xl p-6 sm:p-8 text-white shadow-xl flex flex-col sm:flex-row items-center sm:items-start gap-6">
+      <div className="bg-[#E89520] rounded-3xl p-6 sm:p-8 text-white shadow-xl flex flex-col sm:flex-row items-center sm:items-start gap-6">
         <img
           src={user?.avatar || "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=300&q=80"}
           alt={user?.name}
@@ -162,7 +162,7 @@ export const UserDashboardPage = () => {
           onClick={() => setActiveTab("bookings")}
           className={`pb-3 text-sm font-bold transition border-b-2 flex items-center gap-2 ${
             activeTab === "bookings"
-              ? "border-[#FAA935] text-[#FAA935]"
+              ? "border-[#E89520] text-[#E89520]"
               : "border-transparent text-slate-500 hover:text-slate-800"
           }`}
         >
@@ -172,7 +172,7 @@ export const UserDashboardPage = () => {
           onClick={() => setActiveTab("profile")}
           className={`pb-3 text-sm font-bold transition border-b-2 flex items-center gap-2 ${
             activeTab === "profile"
-              ? "border-[#FAA935] text-[#FAA935]"
+              ? "border-[#E89520] text-[#E89520]"
               : "border-transparent text-slate-500 hover:text-slate-800"
           }`}
         >
@@ -187,7 +187,7 @@ export const UserDashboardPage = () => {
             <TableSkeleton rows={4} />
           ) : bookings.length === 0 ? (
             <div className="bg-slate-50 rounded-3xl p-12 text-center border border-slate-100 space-y-4">
-              <div className="w-16 h-16 rounded-full bg-amber-100 text-[#FAA935] flex items-center justify-center mx-auto text-2xl">
+              <div className="w-16 h-16 rounded-full bg-amber-100 text-[#E89520] flex items-center justify-center mx-auto text-2xl">
                 🎒
               </div>
               <h3 className="text-lg font-bold text-slate-900">No bookings yet</h3>
@@ -196,7 +196,7 @@ export const UserDashboardPage = () => {
               </p>
               <Link
                 to="/packages"
-                className="inline-block px-5 py-2.5 bg-[#FAA935] text-white text-xs font-bold rounded-full shadow-md hover:bg-[#E89520] transition"
+                className="inline-block px-5 py-2.5 bg-[#E89520] text-white text-xs font-bold rounded-full shadow-md hover:bg-[#E89520] transition"
               >
                 Browse Holiday Tours
               </Link>
@@ -232,12 +232,12 @@ export const UserDashboardPage = () => {
                             <div>
                               <Link
                                 to={`/packages/${booking.package?._id}`}
-                                className="font-bold text-slate-900 hover:text-[#FAA935] transition line-clamp-1"
+                                className="font-bold text-slate-900 hover:text-[#E89520] transition line-clamp-1"
                               >
                                 {booking.package?.title || "Custom Package"}
                               </Link>
                               <span className="text-[11px] text-slate-500 flex items-center gap-1 mt-0.5">
-                                <MapPin className="w-3 h-3 text-[#FAA935]" />
+                                <MapPin className="w-3 h-3 text-[#E89520]" />
                                 {booking.package?.destination}
                               </span>
                             </div>
@@ -320,7 +320,7 @@ export const UserDashboardPage = () => {
             </div>
             <div className="flex justify-between py-2 border-b border-slate-100">
               <span className="text-slate-500 font-medium">Account Role</span>
-              <span className="font-bold uppercase text-[#FAA935]">{user?.role}</span>
+              <span className="font-bold uppercase text-[#E89520]">{user?.role}</span>
             </div>
             <div className="flex justify-between py-2">
               <span className="text-slate-500 font-medium">Account Status</span>
@@ -338,7 +338,7 @@ export const UserDashboardPage = () => {
           <div className="bg-white rounded-3xl max-w-lg w-full p-6 shadow-2xl border border-slate-100 space-y-6 animate-in fade-in zoom-in-95">
             <div className="flex items-center justify-between border-b border-slate-100 pb-4">
               <div>
-                <span className="text-[10px] font-bold text-[#FAA935] uppercase tracking-wider">
+                <span className="text-[10px] font-bold text-[#E89520] uppercase tracking-wider">
                   Official Travel Voucher
                 </span>
                 <h3 className="text-base font-bold text-slate-900">
@@ -403,7 +403,7 @@ export const UserDashboardPage = () => {
 
               <div className="bg-amber-50/60 p-3 rounded-2xl flex justify-between items-center border border-amber-200/80">
                 <span className="font-bold text-slate-700">Total Billed</span>
-                <span className="text-lg font-black text-[#FAA935]">
+                <span className="text-lg font-black text-[#E89520]">
                   ₹{selectedBooking.totalAmount.toLocaleString("en-IN")}
                 </span>
               </div>
@@ -423,3 +423,5 @@ export const UserDashboardPage = () => {
     </div>
   );
 };
+
+
